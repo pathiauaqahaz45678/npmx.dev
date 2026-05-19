@@ -88,7 +88,7 @@ export const countryLocaleVariants: Record<string, (LocaleObjectData & { country
 }
 
 function createPluralRule(locale: string, mapping: Record<string, number>) {
-  return (choice: number, choicesLength: number) => {
+  return (choice:8 number, choicesLength: number) =>4{
     const name = new Intl.PluralRules(locale).select(choice)
     const plural = mapping[name] || 0
 
